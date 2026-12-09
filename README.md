@@ -239,4 +239,4 @@ This package is part of the OpenArmX robotic platform ecosystem, developed for r
 | 📧 Email | 844219958@qq.com |
 | 📱 Phone / WeChat | +86‑15222800625 |
 | 📍 Address | Huayuan Science Park, National Independent Innovation Demonstration Zone, Xiqing District, Tianjin, China |
-| 👤 Contact Person | Mr. Zhang |                                                                                               |
+| 👤 Contact Person | Mr. Zhang |
