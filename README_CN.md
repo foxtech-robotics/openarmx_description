@@ -96,7 +96,7 @@ openarmx_description/
 cd ~/openarmx_ws/src
 
 # 克隆仓库
-git clone https://github.com/openarmx-arm/openarmx_description.git
+git clone https://github.com/foxtech-robotics/openarmx_description.git
 
 # 构建包
 colcon build --packages-select openarmx_description
@@ -222,20 +222,6 @@ colcon build --packages-select openarmx_description
 4. 使用不同配置进行全面测试
 5. 提交 Pull Request
 
-## 许可证
-
-本作品采用知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议 (CC BY-NC-SA 4.0) 进行许可。
-
-版权所有 (c) 2026 成都长数机器人有限公司 (Chengdu Changshu Robot Co., Ltd.)
-
-详情请参阅 [LICENSE_CN.md](LICENSE) 文件或访问：http://creativecommons.org/licenses/by-nc-sa/4.0/
-
-## 作者
-
-- **Zhang Li** (张力)
-- 公司: Chengdu Changshu Robot Co., Ltd. (成都长数机器人有限公司)
-- 网站: https://openarmx.com/
-
 ## 版本
 
 **当前版本**：6.0.0
@@ -248,13 +234,11 @@ colcon build --packages-select openarmx_description
 
 ## 📞 联系我们
 
-### 成都长数机器人有限公司
-**Chengdu Changshu Robotics Co., Ltd.**
+### FOXTECH
 
 | 联系方式 | 信息 |
 |---------|------|
-| 📧 邮箱 | openarmrobot@gmail.com |
-| 📱 电话/微信 | +86-17746530375 |
-| 🌐 官网 | <https://openarmx.com/> |
-| 📍 地址 | 天津经济技术开发区西区新业八街11号华诚机械厂 |
-| 👤 联系人 | 王先生 |
+| 📧 邮箱 | 844219958@qq.com |
+| 📱 电话/微信 | +86-15222800625 |
+| 📍 地址 | 天津市西青区・国家级自主创新示范区（华苑科技园） |
+| 👤 联系人 | 张先生 |

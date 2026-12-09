@@ -96,7 +96,7 @@ openarmx_description/
 cd ~/openarmx_ws/src
 
 # Clone the repository
-git clone https://github.com/openarmx-arm/openarmx_description.git
+git clone https://github.com/foxtech-robotics/openarmx_description.git
 
 # Build the package
 colcon build --packages-select openarmx_description
@@ -222,20 +222,6 @@ Contributions are welcome! Please follow these guidelines:
 4. Test thoroughly with different configurations
 5. Submit a pull request
 
-## License
-
-This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
-
-Copyright (c) 2026 Chengdu Changshu Robot Co., Ltd. (成都长数机器人有限公司)
-
-For more details, see the [LICENSE](LICENSE) file or visit: http://creativecommons.org/licenses/by-nc-sa/4.0/
-
-## Author
-
-- **Zhang Li** (张力)
-- Company: Chengdu Changshu Robot Co., Ltd. (成都长数机器人有限公司)
-- Website: https://openarmx.com/
-
 ## Version
 
 **Current Version**: 6.0.0
@@ -247,13 +233,10 @@ This package is part of the OpenArmX robotic platform ecosystem, developed for r
 ---
 
 ## 📞 Contact Us
-
-### Chengdu Changshu Robot Co., Ltd.
-
-| Contact           | Information                                                                                                  |
-| ----------------- | ------------------------------------------------------------------------------------------------------------ |
-| 📧 Email          | [openarmrobot@gmail.com](mailto:openarmrobot@gmail.com)                                                      |
-| 📱 Phone / WeChat | +86-17746530375                                                                                              |
-| 🌐 Website        | [https://openarmx.com/](https://openarmx.com/)                                                               |
-| 📍 Address        | Huacheng Machinery Plant, No.11 Xinye 8th Street, West Area, Tianjin Economic-Technological Development Area |
-| 👤 Contact Person | Mr. Wang                                                                                                     |
+### FOXTECH
+| Contact | Information |
+|---------|------|
+| 📧 Email | 844219958@qq.com |
+| 📱 Phone / WeChat | +86‑15222800625 |
+| 📍 Address | Huayuan Science Park, National Independent Innovation Demonstration Zone, Xiqing District, Tianjin, China |
+| 👤 Contact Person | Mr. Zhang |                                                                                               |
